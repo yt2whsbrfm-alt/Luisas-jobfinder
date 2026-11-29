@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-28T17:35:48+00:00",
+  "generatedAt": "2026-11-29T11:46:21+00:00",
   "region": "Kirchheim unter Teck, grob 20 km (Ortsliste)",
   "profile": "V9: breiterer Branchenabgleich – Industrial Engineering, Produktion, Prozess-/Fabrik-/Materialflussplanung, technische Koordination",
   "sources": [
@@ -63,7 +63,7 @@
       "name": "Jooble",
       "ok": true,
       "pages": 18,
-      "matched": 3
+      "matched": 2
     }
   ],
   "jobs": [
@@ -73,18 +73,18 @@
       "title": "Fertigungsplaner/-in Montage (m/w/d)",
       "company": "Da Vinci Engineering GmbH",
       "location": "Plochingen",
-      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=REFA&rgn=681&pos=4&groupId=41388&elckey=-7681849169826504493&p=1&aq=-2007859164329497823&cid=734&jobAge=91&brelb=100&bscr=10.567737&scr=10.567737",
-      "description": "Kaum etwas motiviert so sehr wie Erfolg. Da Vinci Engineering engagiert sich für den Erfolg der eigenen Mitarbeiter:innen. Werden Sie ein Teil von uns! Fertigungsplaner/-in Montage (m/w/d) Stellen-ID: 22338 Standort: Plochingen Wir suchen kluge und innovative ...",
+      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=Montageplanung&rgn=681&pos=13&groupId=0&elckey=6210653347078886247&p=1&aq=3181355171577456576&cid=734&jobAge=109&brelb=100&bscr=15.013758&scr=15.013758",
+      "description": "...Fertigungs- und Montagetechnik: praktische Planungs- und Projekterfahrung im Fertigungsumfeld, Erfahrung in der Fertigungs- oder Montageplanung, BPS-Kenntnisse bzgl. Wertstrom- und Linienplanung; - Erfahrung bei der Anwendung der Zeitwirtschaftsmethodik MTM...",
       "created": 1795566275083,
-      "matchScore": 76,
+      "matchScore": 82,
       "why": [
         "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: fertigung, montage",
+        "Passende Erfahrung: fertigung, montage, projekt",
         "Arbeitszeit in Originalanzeige prüfen"
       ],
       "workingHoursConfirmed": false,
       "firstFound": "2026-11-25T11:57:07+00:00",
-      "lastSeen": "2026-11-28T17:35:48+00:00"
+      "lastSeen": "2026-11-29T11:46:21+00:00"
     },
     {
       "id": "jooble:1544773417490990500",
