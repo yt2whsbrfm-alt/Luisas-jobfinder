@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T11:48:51+00:00",
+  "generatedAt": "2026-12-05T17:39:46+00:00",
   "region": "Kirchheim unter Teck, grob 20 km (Ortsliste)",
   "profile": "V9: breiterer Branchenabgleich – Industrial Engineering, Produktion, Prozess-/Fabrik-/Materialflussplanung, technische Koordination",
   "sources": [
@@ -73,26 +73,26 @@
       "title": "Fertigungsplaner/-in Montage (m/w/d)",
       "company": "Da Vinci Engineering GmbH",
       "location": "Plochingen",
-      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=Montageplanung&rgn=681&pos=11&groupId=0&elckey=-4721044779245096074&p=1&aq=-7926451756510626172&cid=734&jobAge=253&brelb=100&bscr=14.408166&scr=14.408166",
-      "description": "...Fertigungs- und Montagetechnik: praktische Planungs- und Projekterfahrung im Fertigungsumfeld, Erfahrung in der Fertigungs- oder Montageplanung, BPS-Kenntnisse bzgl. Wertstrom- und Linienplanung; - Erfahrung bei der Anwendung der Zeitwirtschaftsmethodik MTM...",
+      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=REFA&rgn=681&pos=6&groupId=41388&elckey=-5323337380798674532&p=1&aq=-2123934216742956322&cid=734&jobAge=259&brelb=100&bscr=10.444156&scr=10.444156",
+      "description": "Kaum etwas motiviert so sehr wie Erfolg. Da Vinci Engineering engagiert sich für den Erfolg der eigenen Mitarbeiter:innen. Werden Sie ein Teil von uns! Fertigungsplaner/-in Montage (m/w/d) Stellen-ID: 22338 Standort: Plochingen Wir suchen kluge und innovative ...",
       "created": 1795566275083,
-      "matchScore": 82,
+      "matchScore": 76,
       "why": [
         "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: fertigung, montage, projekt",
+        "Passende Erfahrung: fertigung, montage",
         "Arbeitszeit in Originalanzeige prüfen"
       ],
       "workingHoursConfirmed": false,
       "firstFound": "2026-11-25T11:57:07+00:00",
-      "lastSeen": "2026-12-05T11:48:51+00:00"
+      "lastSeen": "2026-12-05T17:39:46+00:00"
     },
     {
-      "id": "jooble:-7395203711756431492",
+      "id": "jooble:1434180155321081093",
       "source": "Jooble",
       "title": "Produktionslogistiker (m/w/d)",
       "company": "Storopack Deutschland GmbH + Co. KG",
       "location": "Metzingen",
-      "url": "https://de.jooble.org/desc/-7395203711756431492?ckey=Produktionslogistik&rgn=681&pos=1&groupId=0&elckey=-5896997008994478734&p=1&aq=-7641210626469519098&cid=734&jobAge=331&brelb=100&bscr=149.39417&scr=149.39417",
+      "url": "https://de.jooble.org/desc/1434180155321081093?ckey=Produktionslogistik&rgn=681&pos=1&groupId=0&elckey=9113189122524330413&p=1&aq=7950991040859180380&cid=734&jobAge=355&brelb=100&bscr=148.48625&scr=148.48625",
       "description": "...eine international führende Unternehmensgruppe, die Schutzverpackungen und technische Formteile entwickelt und produziert. Produktionslogistiker (m/w/d) Standort: Metzingen WAS SIE BEI UNS ERWARTET Versorgung der Produktion mit Mutterrollen sowie...",
       "created": 1795219200000,
       "matchScore": 62,
@@ -102,8 +102,8 @@
         "Arbeitszeit in Originalanzeige prüfen"
       ],
       "workingHoursConfirmed": false,
-      "firstFound": "2026-12-04T17:52:44+00:00",
-      "lastSeen": "2026-12-04T17:52:44+00:00"
+      "firstFound": "2026-12-05T17:39:46+00:00",
+      "lastSeen": "2026-12-05T17:39:46+00:00"
     }
   ]
 }
