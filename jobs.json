@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-11T18:16:37+00:00",
+  "generatedAt": "2026-12-12T12:02:18+00:00",
   "region": "Kirchheim unter Teck, grob 20 km (Ortsliste)",
   "profile": "V9: breiterer Branchenabgleich – Industrial Engineering, Produktion, Prozess-/Fabrik-/Materialflussplanung, technische Koordination",
   "sources": [
@@ -63,7 +63,7 @@
       "name": "Jooble",
       "ok": true,
       "pages": 18,
-      "matched": 1
+      "matched": 2
     }
   ],
   "jobs": [
@@ -73,18 +73,18 @@
       "title": "Fertigungsplaner/-in Montage (m/w/d)",
       "company": "Da Vinci Engineering GmbH",
       "location": "Plochingen",
-      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=REFA&rgn=681&pos=5&groupId=41388&elckey=8314008591803816918&p=1&aq=-4070048646453215399&cid=734&jobAge=403&brelb=100&bscr=10.616855&scr=10.616855",
-      "description": "Kaum etwas motiviert so sehr wie Erfolg. Da Vinci Engineering engagiert sich für den Erfolg der eigenen Mitarbeiter:innen. Werden Sie ein Teil von uns! Fertigungsplaner/-in Montage (m/w/d) Stellen-ID: 22338 Standort: Plochingen Wir suchen kluge und innovative ...",
+      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=Montageplanung&rgn=681&pos=12&groupId=0&elckey=4641117785296707269&p=1&aq=-2289449977949324059&cid=734&jobAge=421&brelb=100&bscr=14.285972&scr=14.285972",
+      "description": "...Fertigungs- und Montagetechnik: praktische Planungs- und Projekterfahrung im Fertigungsumfeld, Erfahrung in der Fertigungs- oder Montageplanung, BPS-Kenntnisse bzgl. Wertstrom- und Linienplanung; - Erfahrung bei der Anwendung der Zeitwirtschaftsmethodik MTM...",
       "created": 1795566275083,
-      "matchScore": 76,
+      "matchScore": 82,
       "why": [
         "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: fertigung, montage",
+        "Passende Erfahrung: fertigung, montage, projekt",
         "Arbeitszeit in Originalanzeige prüfen"
       ],
       "workingHoursConfirmed": false,
       "firstFound": "2026-11-25T11:57:07+00:00",
-      "lastSeen": "2026-12-11T18:16:37+00:00"
+      "lastSeen": "2026-12-12T12:02:18+00:00"
     },
     {
       "id": "jooble:4703808364401791925",
@@ -92,7 +92,7 @@
       "title": "Bekleidungstechniker - Technische Arbeitsvorbereitung (m/w/d)",
       "company": "LUISA CERANO GmbH & Co. KG",
       "location": "Nürtingen",
-      "url": "https://de.jooble.org/desc/4703808364401791925?ckey=Arbeitsvorbereitung&rgn=681&pos=7&groupId=26702&elckey=-7252547771197872893&p=1&aq=137543268715022588&cid=734&jobAge=14&brelb=110&bscr=41.931618&scr=41.931618",
+      "url": "https://de.jooble.org/desc/4703808364401791925?ckey=Arbeitsvorbereitung&rgn=681&pos=6&groupId=26702&elckey=-8126365327780178346&p=1&aq=-3225380184951226595&cid=734&jobAge=38&brelb=110&bscr=42.11669&scr=42.11669",
       "description": "...Mitarbeitern, Lieferanten, Produzenten und Kunden sind für uns kein Trend, sondern Tradition. Für unser Team im Bereich Technik / Arbeitsvorbereitung am Standort Nürtingen suchen wir zum nächstmöglichen Zeitpunkt einen kompetenten und motivierten Bekleidungstechniker -...",
       "created": 1796992984867,
       "matchScore": 73,
@@ -103,7 +103,7 @@
       ],
       "workingHoursConfirmed": false,
       "firstFound": "2026-12-11T12:21:59+00:00",
-      "lastSeen": "2026-12-11T12:21:59+00:00"
+      "lastSeen": "2026-12-12T12:02:18+00:00"
     }
   ]
 }
