@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T11:34:19+00:00",
+  "generatedAt": "2026-12-18T17:26:21+00:00",
   "region": "Kirchheim unter Teck, grob 20 km (Ortsliste)",
   "profile": "V9: breiterer Branchenabgleich – Industrial Engineering, Produktion, Prozess-/Fabrik-/Materialflussplanung, technische Koordination",
   "sources": [
@@ -63,29 +63,10 @@
       "name": "Jooble",
       "ok": true,
       "pages": 18,
-      "matched": 3
+      "matched": 1
     }
   ],
   "jobs": [
-    {
-      "id": "jooble:-9186961184893746104",
-      "source": "Jooble",
-      "title": "Fertigungsplaner/-in Montage (m/w/d)",
-      "company": "Da Vinci Engineering GmbH",
-      "location": "Plochingen",
-      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=Montageplanung&rgn=681&pos=5&groupId=0&elckey=-383292626601724419&p=1&aq=-2271258353222472328&cid=734&jobAge=565&brelb=100&bscr=14.509388&scr=14.509388",
-      "description": "...Fertigungs- und Montagetechnik: praktische Planungs- und Projekterfahrung im Fertigungsumfeld, Erfahrung in der Fertigungs- oder Montageplanung, BPS-Kenntnisse bzgl. Wertstrom- und Linienplanung; - Erfahrung bei der Anwendung der Zeitwirtschaftsmethodik MTM...",
-      "created": 1795566275083,
-      "matchScore": 82,
-      "why": [
-        "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: fertigung, montage, projekt",
-        "Arbeitszeit in Originalanzeige prüfen"
-      ],
-      "workingHoursConfirmed": false,
-      "firstFound": "2026-11-25T11:57:07+00:00",
-      "lastSeen": "2026-12-18T11:34:19+00:00"
-    },
     {
       "id": "jooble:1273185946133137390",
       "source": "Jooble",
@@ -103,6 +84,25 @@
       "workingHoursConfirmed": true,
       "firstFound": "2026-12-18T11:34:19+00:00",
       "lastSeen": "2026-12-18T11:34:19+00:00"
+    },
+    {
+      "id": "jooble:-9186961184893746104",
+      "source": "Jooble",
+      "title": "Fertigungsplaner/-in Montage (m/w/d)",
+      "company": "Da Vinci Engineering GmbH",
+      "location": "Plochingen",
+      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=REFA&rgn=681&pos=3&groupId=41388&elckey=-412259822766303922&p=1&aq=-7595439664191445000&cid=734&jobAge=571&brelb=100&bscr=10.329321&scr=10.329321",
+      "description": "Kaum etwas motiviert so sehr wie Erfolg. Da Vinci Engineering engagiert sich für den Erfolg der eigenen Mitarbeiter:innen. Werden Sie ein Teil von uns! Fertigungsplaner/-in Montage (m/w/d) Stellen-ID: 22338 Standort: Plochingen Wir suchen kluge und innovative ...",
+      "created": 1795566275083,
+      "matchScore": 76,
+      "why": [
+        "Tätigkeitsbereich passt zum Suchprofil",
+        "Passende Erfahrung: fertigung, montage",
+        "Arbeitszeit in Originalanzeige prüfen"
+      ],
+      "workingHoursConfirmed": false,
+      "firstFound": "2026-11-25T11:57:07+00:00",
+      "lastSeen": "2026-12-18T17:26:21+00:00"
     },
     {
       "id": "jooble:652015938418429835",
