@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-17T17:25:04+00:00",
+  "generatedAt": "2026-12-18T11:34:19+00:00",
   "region": "Kirchheim unter Teck, grob 20 km (Ortsliste)",
   "profile": "V9: breiterer Branchenabgleich – Industrial Engineering, Produktion, Prozess-/Fabrik-/Materialflussplanung, technische Koordination",
   "sources": [
@@ -63,7 +63,7 @@
       "name": "Jooble",
       "ok": true,
       "pages": 18,
-      "matched": 1
+      "matched": 3
     }
   ],
   "jobs": [
@@ -73,28 +73,46 @@
       "title": "Fertigungsplaner/-in Montage (m/w/d)",
       "company": "Da Vinci Engineering GmbH",
       "location": "Plochingen",
-      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=REFA&rgn=681&pos=3&groupId=41388&elckey=4170948930202436457&p=1&aq=1283945629334262034&cid=734&jobAge=547&brelb=100&bscr=10.413905&scr=10.413905",
-      "description": "Kaum etwas motiviert so sehr wie Erfolg. Da Vinci Engineering engagiert sich für den Erfolg der eigenen Mitarbeiter:innen. Werden Sie ein Teil von uns! Fertigungsplaner/-in Montage (m/w/d) Stellen-ID: 22338 Standort: Plochingen Wir suchen kluge und innovative ...",
+      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=Montageplanung&rgn=681&pos=5&groupId=0&elckey=-383292626601724419&p=1&aq=-2271258353222472328&cid=734&jobAge=565&brelb=100&bscr=14.509388&scr=14.509388",
+      "description": "...Fertigungs- und Montagetechnik: praktische Planungs- und Projekterfahrung im Fertigungsumfeld, Erfahrung in der Fertigungs- oder Montageplanung, BPS-Kenntnisse bzgl. Wertstrom- und Linienplanung; - Erfahrung bei der Anwendung der Zeitwirtschaftsmethodik MTM...",
       "created": 1795566275083,
-      "matchScore": 76,
+      "matchScore": 82,
       "why": [
         "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: fertigung, montage",
+        "Passende Erfahrung: fertigung, montage, projekt",
         "Arbeitszeit in Originalanzeige prüfen"
       ],
       "workingHoursConfirmed": false,
       "firstFound": "2026-11-25T11:57:07+00:00",
-      "lastSeen": "2026-12-17T17:25:04+00:00"
+      "lastSeen": "2026-12-18T11:34:19+00:00"
     },
     {
-      "id": "jooble:-4117526931070416680",
+      "id": "jooble:1273185946133137390",
       "source": "Jooble",
-      "title": "Bekleidungstechniker - Technische Arbeitsvorbereitung (M/W/D)",
+      "title": "Arbeitsvorbereitung Hoch- und Ingenieurbau (m/w/d)",
+      "company": "Gottlob Brodbeck GmbH & Co. KG Bauunternehmung",
+      "location": "Metzingen",
+      "url": "https://de.jooble.org/desc/1273185946133137390?ckey=Arbeitsvorbereitung&rgn=681&pos=29&groupId=26702&elckey=8008987402188073294&p=1&aq=-4882380846973219404&cid=734&jobAge=10&brelb=100&bscr=24.325087&scr=24.325087",
+      "description": "...zum Bautechniker oder eine vergleichbare Ausbildung abgeschlossen - Sie bringen idealerweise erste Berufserfahrung in der Arbeitsvorbereitung mit - Sie sind mit Prozessen wie der Massenermittlung und dem Umgang mit CAD-Modellen vertraut - Sie verfügen über Kenntnisse...",
+      "created": 1797563180127,
+      "matchScore": 76,
+      "why": [
+        "Tätigkeitsbereich passt zum Suchprofil",
+        "Passende Erfahrung: arbeitsvorbereitung, prozess"
+      ],
+      "workingHoursConfirmed": true,
+      "firstFound": "2026-12-18T11:34:19+00:00",
+      "lastSeen": "2026-12-18T11:34:19+00:00"
+    },
+    {
+      "id": "jooble:652015938418429835",
+      "source": "Jooble",
+      "title": "Bekleidungstechniker - Technische Arbeitsvorbereitung (m/w/d)",
       "company": "LUISA CERANO GmbH & Co. KG",
       "location": "Nürtingen",
-      "url": "https://de.jooble.org/desc/-4117526931070416680?ckey=Arbeitsvorbereitung&rgn=681&pos=7&groupId=26702&elckey=753177759567326193&p=1&aq=-4712450954736932034&cid=734&jobAge=1&brelb=110&bscr=41.636673&scr=41.636673",
-      "description": "...Mitarbeitern, Lieferanten, Produzenten und Kunden sind für uns kein Trend, sondern Tradition.Für unser Team im Bereich Technik / Arbeitsvorbereitung am Standort Nürtingen suchen wir zum nächstmöglichen Zeitpunkt einen kompetenten und motiviertenBekleidungstechniker -...",
-      "created": 1797422932613,
+      "url": "https://de.jooble.org/desc/652015938418429835?ckey=Arbeitsvorbereitung&rgn=681&pos=7&groupId=26702&elckey=8008987402188073294&p=1&aq=-4882380846973219404&cid=734&jobAge=1&brelb=110&bscr=42.09752&scr=42.09752",
+      "description": "...Mitarbeitern, Lieferanten, Produzenten und Kunden sind für uns kein Trend, sondern Tradition. Für unser Team im Bereich Technik / Arbeitsvorbereitung am Standort Nürtingen suchen wir zum nächstmöglichen Zeitpunkt einen kompetenten und motivierten Bekleidungstechniker -...",
+      "created": 1797594721117,
       "matchScore": 73,
       "why": [
         "Tätigkeitsbereich passt zum Suchprofil",
@@ -102,26 +120,8 @@
         "Arbeitszeit in Originalanzeige prüfen"
       ],
       "workingHoursConfirmed": false,
-      "firstFound": "2026-12-16T11:40:38+00:00",
-      "lastSeen": "2026-12-16T11:40:38+00:00"
-    },
-    {
-      "id": "jooble:849299455460651527",
-      "source": "Jooble",
-      "title": "Arbeitsvorbereiter - Disposition / Montageplanung (m/w/d)",
-      "company": "Workwise GmbH",
-      "location": "Bissingen an der Teck",
-      "url": "https://de.jooble.org/desc/849299455460651527?ckey=Production+Planner&rgn=681&pos=2&groupId=20182&elckey=-1528471683094636174&p=1&aq=4129160533121585466&cid=734&jobAge=43&brelb=100&bscr=23.47377&scr=23.47377",
-      "description": "Über Clauss Markisen Projekt GmbH Was entsteht, wenn Leidenschaft und Präzision zusammentreffen? Wir gestalten die Zukunft textiler Systeme, die Gebäude sicherer und komfortabler machen. Vergewissern Sie sich, dass alle Ihre Bewerbungsunterlagen aktuell und in Ordnung...",
-      "created": 1797292800000,
-      "matchScore": 70,
-      "why": [
-        "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: projekt"
-      ],
-      "workingHoursConfirmed": true,
-      "firstFound": "2026-12-16T11:40:38+00:00",
-      "lastSeen": "2026-12-16T17:26:18+00:00"
+      "firstFound": "2026-12-18T11:34:19+00:00",
+      "lastSeen": "2026-12-18T11:34:19+00:00"
     }
   ]
 }
