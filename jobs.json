@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-21T17:30:21+00:00",
+  "generatedAt": "2026-12-22T17:53:36+00:00",
   "region": "Kirchheim unter Teck, grob 20 km (Ortsliste)",
   "profile": "V9: breiterer Branchenabgleich – Industrial Engineering, Produktion, Prozess-/Fabrik-/Materialflussplanung, technische Koordination",
   "sources": [
@@ -63,17 +63,36 @@
       "name": "Jooble",
       "ok": true,
       "pages": 18,
-      "matched": 1
+      "matched": 2
     }
   ],
   "jobs": [
+    {
+      "id": "jooble:-9186961184893746104",
+      "source": "Jooble",
+      "title": "Fertigungsplaner/-in Montage (m/w/d)",
+      "company": "Da Vinci Engineering GmbH",
+      "location": "Plochingen",
+      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=Montageplanung&rgn=681&pos=5&groupId=0&elckey=8994916596364578772&p=1&aq=7163270574964383773&cid=734&jobAge=667&brelb=100&bscr=14.697355&scr=14.697355",
+      "description": "...Fertigungs- und Montagetechnik: praktische Planungs- und Projekterfahrung im Fertigungsumfeld, Erfahrung in der Fertigungs- oder Montageplanung, BPS-Kenntnisse bzgl. Wertstrom- und Linienplanung; - Erfahrung bei der Anwendung der Zeitwirtschaftsmethodik MTM...",
+      "created": 1795566275083,
+      "matchScore": 82,
+      "why": [
+        "Tätigkeitsbereich passt zum Suchprofil",
+        "Passende Erfahrung: fertigung, montage, projekt",
+        "Arbeitszeit in Originalanzeige prüfen"
+      ],
+      "workingHoursConfirmed": false,
+      "firstFound": "2026-11-25T11:57:07+00:00",
+      "lastSeen": "2026-12-22T17:53:36+00:00"
+    },
     {
       "id": "jooble:1273185946133137390",
       "source": "Jooble",
       "title": "Arbeitsvorbereitung Hoch- und Ingenieurbau (m/w/d)",
       "company": "Gottlob Brodbeck GmbH & Co. KG Bauunternehmung",
       "location": "Metzingen",
-      "url": "https://de.jooble.org/desc/1273185946133137390?ckey=Arbeitsvorbereitung&rgn=681&pos=28&groupId=26702&elckey=-796495309986221371&p=1&aq=-1684889659408680839&cid=734&jobAge=82&brelb=100&bscr=24.105589&scr=24.105589",
+      "url": "https://de.jooble.org/desc/1273185946133137390?ckey=Arbeitsvorbereitung&rgn=681&pos=26&groupId=26702&elckey=1592973556328652317&p=1&aq=-7545842874168116679&cid=734&jobAge=112&brelb=100&bscr=24.422316&scr=24.422316",
       "description": "...zum Bautechniker oder eine vergleichbare Ausbildung abgeschlossen - Sie bringen idealerweise erste Berufserfahrung in der Arbeitsvorbereitung mit - Sie sind mit Prozessen wie der Massenermittlung und dem Umgang mit CAD-Modellen vertraut - Sie verfügen über Kenntnisse...",
       "created": 1797563180127,
       "matchScore": 76,
@@ -83,26 +102,7 @@
       ],
       "workingHoursConfirmed": true,
       "firstFound": "2026-12-18T11:34:19+00:00",
-      "lastSeen": "2026-12-21T11:42:36+00:00"
-    },
-    {
-      "id": "jooble:-9186961184893746104",
-      "source": "Jooble",
-      "title": "Fertigungsplaner/-in Montage (m/w/d)",
-      "company": "Da Vinci Engineering GmbH",
-      "location": "Plochingen",
-      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=REFA&rgn=681&pos=3&groupId=41388&elckey=-6729303172342181235&p=1&aq=8516489941241398492&cid=734&jobAge=643&brelb=100&bscr=10.153965&scr=10.153965",
-      "description": "Kaum etwas motiviert so sehr wie Erfolg. Da Vinci Engineering engagiert sich für den Erfolg der eigenen Mitarbeiter:innen. Werden Sie ein Teil von uns! Fertigungsplaner/-in Montage (m/w/d) Stellen-ID: 22338 Standort: Plochingen Wir suchen kluge und innovative ...",
-      "created": 1795566275083,
-      "matchScore": 76,
-      "why": [
-        "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: fertigung, montage",
-        "Arbeitszeit in Originalanzeige prüfen"
-      ],
-      "workingHoursConfirmed": false,
-      "firstFound": "2026-11-25T11:57:07+00:00",
-      "lastSeen": "2026-12-21T17:30:21+00:00"
+      "lastSeen": "2026-12-22T17:53:36+00:00"
     }
   ]
 }
