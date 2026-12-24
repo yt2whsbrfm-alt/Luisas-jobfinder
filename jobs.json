@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-23T21:47:47+00:00",
+  "generatedAt": "2026-12-24T17:36:21+00:00",
   "region": "Kirchheim unter Teck, grob 20 km (Ortsliste)",
   "profile": "V9: breiterer Branchenabgleich – Industrial Engineering, Produktion, Prozess-/Fabrik-/Materialflussplanung, technische Koordination",
   "sources": [
@@ -63,17 +63,36 @@
       "name": "Jooble",
       "ok": true,
       "pages": 18,
-      "matched": 1
+      "matched": 3
     }
   ],
   "jobs": [
+    {
+      "id": "jooble:-9186961184893746104",
+      "source": "Jooble",
+      "title": "Fertigungsplaner/-in Montage (m/w/d)",
+      "company": "Da Vinci Engineering GmbH",
+      "location": "Plochingen",
+      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=Montageplanung&rgn=681&pos=5&groupId=0&elckey=975149901205095924&p=1&aq=-3823204635541960135&cid=734&jobAge=715&brelb=100&bscr=14.653619&scr=14.653619",
+      "description": "...Fertigungs- und Montagetechnik: praktische Planungs- und Projekterfahrung im Fertigungsumfeld, Erfahrung in der Fertigungs- oder Montageplanung, BPS-Kenntnisse bzgl. Wertstrom- und Linienplanung; - Erfahrung bei der Anwendung der Zeitwirtschaftsmethodik MTM...",
+      "created": 1795566275083,
+      "matchScore": 82,
+      "why": [
+        "Tätigkeitsbereich passt zum Suchprofil",
+        "Passende Erfahrung: fertigung, montage, projekt",
+        "Arbeitszeit in Originalanzeige prüfen"
+      ],
+      "workingHoursConfirmed": false,
+      "firstFound": "2026-11-25T11:57:07+00:00",
+      "lastSeen": "2026-12-24T17:36:21+00:00"
+    },
     {
       "id": "jooble:1273185946133137390",
       "source": "Jooble",
       "title": "Arbeitsvorbereitung Hoch- und Ingenieurbau (m/w/d)",
       "company": "Gottlob Brodbeck GmbH & Co. KG Bauunternehmung",
       "location": "Metzingen",
-      "url": "https://de.jooble.org/desc/1273185946133137390?ckey=Arbeitsvorbereitung&rgn=681&pos=31&groupId=26702&elckey=3720304251674799533&p=1&aq=5011049241261914484&cid=734&jobAge=136&brelb=100&bscr=24.366898&scr=24.366898",
+      "url": "https://de.jooble.org/desc/1273185946133137390?ckey=Arbeitsvorbereitung&rgn=681&pos=29&groupId=26702&elckey=5847634947020946749&p=1&aq=-3042774524161766747&cid=734&jobAge=160&brelb=100&bscr=24.241276&scr=24.241276",
       "description": "...zum Bautechniker oder eine vergleichbare Ausbildung abgeschlossen - Sie bringen idealerweise erste Berufserfahrung in der Arbeitsvorbereitung mit - Sie sind mit Prozessen wie der Massenermittlung und dem Umgang mit CAD-Modellen vertraut - Sie verfügen über Kenntnisse...",
       "created": 1797563180127,
       "matchScore": 76,
@@ -83,26 +102,7 @@
       ],
       "workingHoursConfirmed": true,
       "firstFound": "2026-12-18T11:34:19+00:00",
-      "lastSeen": "2026-12-23T17:47:11+00:00"
-    },
-    {
-      "id": "jooble:-9186961184893746104",
-      "source": "Jooble",
-      "title": "Fertigungsplaner/-in Montage (m/w/d)",
-      "company": "Da Vinci Engineering GmbH",
-      "location": "Plochingen",
-      "url": "https://de.jooble.org/desc/-9186961184893746104?ckey=REFA&rgn=681&pos=3&groupId=41388&elckey=-2302554869254434373&p=1&aq=1929115882548523865&cid=734&jobAge=695&brelb=100&bscr=10.3602915&scr=10.3602915",
-      "description": "Kaum etwas motiviert so sehr wie Erfolg. Da Vinci Engineering engagiert sich für den Erfolg der eigenen Mitarbeiter:innen. Werden Sie ein Teil von uns! Fertigungsplaner/-in Montage (m/w/d) Stellen-ID: 22338 Standort: Plochingen Wir suchen kluge und innovative ...",
-      "created": 1795566275083,
-      "matchScore": 76,
-      "why": [
-        "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: fertigung, montage",
-        "Arbeitszeit in Originalanzeige prüfen"
-      ],
-      "workingHoursConfirmed": false,
-      "firstFound": "2026-11-25T11:57:07+00:00",
-      "lastSeen": "2026-12-23T21:47:47+00:00"
+      "lastSeen": "2026-12-24T17:36:21+00:00"
     },
     {
       "id": "jooble:4617525153952015390",
@@ -110,7 +110,7 @@
       "title": "Bekleidungstechniker - Technische Arbeitsvorbereitung (m/w/d)",
       "company": "LUISA CERANO GMBH & CO. KG",
       "location": "Nürtingen",
-      "url": "https://de.jooble.org/desc/4617525153952015390?ckey=Arbeitsvorbereitung&rgn=681&pos=11&groupId=26702&elckey=3720304251674799533&p=1&aq=5011049241261914484&cid=734&jobAge=547&brelb=100&bscr=41.457355&scr=41.457355",
+      "url": "https://de.jooble.org/desc/4617525153952015390?ckey=Arbeitsvorbereitung&rgn=681&pos=8&groupId=26702&elckey=5847634947020946749&p=1&aq=-3042774524161766747&cid=734&jobAge=571&brelb=100&bscr=41.401436&scr=41.401436",
       "description": "...Mitarbeitern, Lieferanten, Produzenten und Kunden sind für uns kein Trend, sondern Tradition. Für unser Team im Bereich Technik / Arbeitsvorbereitung am Standort Nürtingen suchen wir zum nächstmöglichen Zeitpunkt einen kompetenten und motivierten Bekleidungstechniker -...",
       "created": 1796083200000,
       "matchScore": 73,
@@ -121,7 +121,7 @@
       ],
       "workingHoursConfirmed": false,
       "firstFound": "2026-12-23T17:47:11+00:00",
-      "lastSeen": "2026-12-23T17:47:11+00:00"
+      "lastSeen": "2026-12-24T17:36:21+00:00"
     }
   ]
 }
