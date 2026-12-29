@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-29T18:39:33+00:00",
+  "generatedAt": "2026-12-29T22:33:49+00:00",
   "region": "Kirchheim unter Teck, grob 20 km (Ortsliste)",
   "profile": "V9: breiterer Branchenabgleich – Industrial Engineering, Produktion, Prozess-/Fabrik-/Materialflussplanung, technische Koordination",
   "sources": [
@@ -63,7 +63,7 @@
       "name": "Jooble",
       "ok": true,
       "pages": 18,
-      "matched": 4
+      "matched": 2
     }
   ],
   "jobs": [
@@ -73,18 +73,18 @@
       "title": "Fertigungsplaner/-in Montage (m/w/d)",
       "company": "Da Vinci Engineering GmbH",
       "location": "Plochingen",
-      "url": "https://de.jooble.org/desc/-6733452413241429353?ckey=Montageplanung&rgn=681&pos=14&groupId=0&elckey=-8976923977819563507&p=1&aq=-4432356623184311134&cid=734&jobAge=113&brelb=100&bscr=14.567571&scr=14.567571",
-      "description": "...Fertigungs- und Montagetechnik: praktische Planungs- und Projekterfahrung im Fertigungsumfeld, Erfahrung in der Fertigungs- oder Montageplanung, BPS-Kenntnisse bzgl. Wertstrom- und Linienplanung; Erfahrung bei der Anwendung der Zeitwirtschaftsmethodik MTM...",
+      "url": "https://de.jooble.org/desc/-6733452413241429353?ckey=REFA&rgn=681&pos=3&groupId=41388&elckey=-4811139270602994149&p=1&aq=3234596164363089498&cid=734&jobAge=117&brelb=100&bscr=10.305768&scr=10.305768",
+      "description": "Kaum etwas motiviert so sehr wie Erfolg. Da Vinci Engineering engagiert sich für den Erfolg der eigenen Mitarbeiter:innen. Werden Sie ein Teil von uns! Fertigungsplaner/-in Montage (m/w/d) Stellen-ID: 22338 Standort: Plochingen Wir suchen kluge und innovative ...",
       "created": 1798166855860,
-      "matchScore": 82,
+      "matchScore": 76,
       "why": [
         "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: fertigung, montage, projekt",
+        "Passende Erfahrung: fertigung, montage",
         "Arbeitszeit in Originalanzeige prüfen"
       ],
       "workingHoursConfirmed": false,
       "firstFound": "2026-12-25T17:32:41+00:00",
-      "lastSeen": "2026-12-29T18:39:33+00:00"
+      "lastSeen": "2026-12-29T22:33:49+00:00"
     },
     {
       "id": "jooble:1273185946133137390",
@@ -129,17 +129,16 @@
       "title": "Arbeitsvorbereiter - Disposition / Montageplanung (m/w/d)",
       "company": "clauss markisen Projekt GmbH",
       "location": "Bissingen an der Teck",
-      "url": "https://de.jooble.org/desc/2124098660029086157?ckey=Montageplanung&rgn=681&pos=1&groupId=0&elckey=-8976923977819563507&p=1&aq=-4432356623184311134&cid=734&jobAge=1892&brelb=100&bscr=261.18076&scr=261.18076",
-      "description": "...Gebr. Heller Maschinenfabrik GmbH Nürtingen Teilweise Home-Office vor 2 Tagen C Arbeitsvorbereiter - Disposition / Montageplanung (m/w/d) clauss markisen Projekt GmbH Feste Anstellung Vollzeit Erschienen: vor 1 Tag Schnelle Bewerbung...",
+      "url": "https://de.jooble.org/desc/2124098660029086157?ckey=Production+Planner&rgn=681&pos=1&groupId=20182&elckey=-6062457143714547967&p=1&aq=-2477339436654113243&cid=734&jobAge=1896&brelb=100&bscr=22.791655&scr=22.791655",
+      "description": "Job posten Verpasse keine Chance. Wir finden Jobs, die zu dir passen Diese Jobs waren bei anderen Jobsuchenden beliebt Wacker Consulting – Beratung für den Mittelstand Nürtingen vor 5 Tagen Thomson Neff Industries GmbH Wolfschlugen vor 1 Woche ...",
       "created": 1791763200000,
-      "matchScore": 73,
+      "matchScore": 67,
       "why": [
-        "Tätigkeitsbereich passt zum Suchprofil",
-        "Passende Erfahrung: montage, projekt"
+        "Tätigkeitsbereich passt zum Suchprofil"
       ],
       "workingHoursConfirmed": true,
       "firstFound": "2026-12-29T18:39:33+00:00",
-      "lastSeen": "2026-12-29T18:39:33+00:00"
+      "lastSeen": "2026-12-29T22:33:49+00:00"
     }
   ]
 }
